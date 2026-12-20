@@ -1,7 +1,7 @@
 url: https://aal-site.vercel.app/health.txt
-status: up
-code: 200
-responseTime: 95
-lastUpdated: 2026-12-20T01:44:46.398Z
+status: down
+code: 503
+responseTime: 96
+lastUpdated: 2026-12-20T20:48:05.258Z
 startTime: 2026-10-22T06:09:13.145Z
 generator: Upptime <https://github.com/upptime/upptime>
