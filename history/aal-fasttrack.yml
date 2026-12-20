@@ -1,7 +1,7 @@
 url: https://fasttrack.aal.vn/health.txt
-status: up
-code: 200
-responseTime: 845
-lastUpdated: 2026-12-20T01:44:48.464Z
+status: down
+code: 503
+responseTime: 30
+lastUpdated: 2026-12-20T20:49:15.852Z
 startTime: 2026-10-22T06:10:00.215Z
 generator: Upptime <https://github.com/upptime/upptime>
